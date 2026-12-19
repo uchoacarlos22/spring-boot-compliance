@@ -1,4 +1,4 @@
-# DIO Spring Boot - Course 04: Spring Cloud OpenFeign (compliance)
+# Spring Boot Compliance
 
 ## Introduction
 
@@ -43,17 +43,6 @@ Primary flow:
 
 - Feign fallback behavior supports graceful degradation on remote failures.
 - The use case remains predictable under partial integration outages.
-
-## Shared Architecture References
-
-Common architecture concepts are documented in the root README:
-
-- [DDD layers](../README.md#ddd-layered-architecture)
-- [Class vs record](../README.md#java-class-vs-java-record-in-domain-modeling)
-- [Strong typed identifiers](../README.md#strong-typed-identifiers)
-- [Repository pattern](../README.md#repository-pattern)
-- [Use cases and Clean Architecture](../README.md#use-cases-and-clean-architecture)
-- [Docker Compose support](../README.md#docker-compose-support-in-development)
 
 ## Mockoon Setup (Local API Simulation)
 
